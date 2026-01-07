@@ -589,6 +589,17 @@ h6 {
 
 }
 
+.name-error-message,
+.phone-error-message,
+.email-error-message,
+.message-error-message,
+.subject-error-message {
+    color: red;
+    font-size: 12px;
+    margin-top: 4px;
+    display: none;
+}
+
 .map-container {
     position: relative;
     width: 100%;
